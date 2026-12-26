@@ -1,0 +1,234 @@
+{
+  "week1_accuracy": 0.8749495764421138,
+  "split": {
+    "train": 39660,
+    "test": 9916,
+    "validation": 7932,
+    "seed": 42
+  },
+  "validation": [
+    {
+      "model": "Unigram LR",
+      "validation_accuracy": 0.8977559253656077,
+      "validation_macro_f1": 0.8977336749072201,
+      "train_seconds": 96.94473669799999
+    },
+    {
+      "model": "Bigram LR",
+      "validation_accuracy": 0.9130105900151286,
+      "validation_macro_f1": 0.9129944602142661,
+      "train_seconds": 152.83304135500003
+    },
+    {
+      "model": "Bigram NB",
+      "validation_accuracy": 0.8850226928895613,
+      "validation_macro_f1": 0.8850226636502718,
+      "train_seconds": 155.82538995200002
+    },
+    {
+      "model": "NB-weighted bigram LR",
+      "validation_accuracy": 0.916036308623298,
+      "validation_macro_f1": 0.9160308420605829,
+      "train_seconds": 112.69226280699999
+    }
+  ],
+  "test": [
+    {
+      "model": "Unigram LR",
+      "test_accuracy": 0.9006655909640984,
+      "test_macro_f1": 0.9006535867936969,
+      "selected": false
+    },
+    {
+      "model": "Bigram LR",
+      "test_accuracy": 0.9149858814037919,
+      "test_macro_f1": 0.9149736359609795,
+      "selected": false
+    },
+    {
+      "model": "Bigram NB",
+      "test_accuracy": 0.8942113755546591,
+      "test_macro_f1": 0.8942062530171819,
+      "selected": false
+    },
+    {
+      "model": "NB-weighted bigram LR",
+      "test_accuracy": 0.9174062121823315,
+      "test_macro_f1": 0.917395484951236,
+      "selected": true
+    }
+  ],
+  "chosen": "NB-weighted bigram LR",
+  "best_required_tfidf_variant": "Bigram LR",
+  "report": {
+    "negative": {
+      "precision": 0.9235197368421053,
+      "recall": 0.909495849362219,
+      "f1-score": 0.9164541466897889,
+      "support": 4939.0
+    },
+    "positive": {
+      "precision": 0.911520190023753,
+      "recall": 0.9252561784207354,
+      "f1-score": 0.9183368232126832,
+      "support": 4977.0
+    },
+    "accuracy": 0.9174062121823315,
+    "macro avg": {
+      "precision": 0.9175199634329292,
+      "recall": 0.9173760138914773,
+      "f1-score": 0.917395484951236,
+      "support": 9916.0
+    },
+    "weighted avg": {
+      "precision": 0.9174969711588722,
+      "recall": 0.9174062121823315,
+      "f1-score": 0.9173990923386841,
+      "support": 9916.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4492,
+      447
+    ],
+    [
+      372,
+      4605
+    ]
+  ],
+  "positive_terms": [
+    [
+      "definitely worth",
+      2.675938872677248
+    ],
+    [
+      "best roles",
+      2.5022724296655032
+    ],
+    [
+      "blew me",
+      2.220390728504434
+    ],
+    [
+      "right amount",
+      2.0803439530193004
+    ],
+    [
+      "won regret",
+      2.001184777910258
+    ],
+    [
+      "very moving",
+      1.990221155323606
+    ],
+    [
+      "dull moment",
+      1.9772856579165008
+    ],
+    [
+      "intelligent comedy",
+      1.8436673837681883
+    ],
+    [
+      "highly recommend",
+      1.8237621068108048
+    ],
+    [
+      "bracco",
+      1.8027975354659391
+    ],
+    [
+      "beautiful movie",
+      1.7333547249520223
+    ],
+    [
+      "10 out",
+      1.7093540141828467
+    ],
+    [
+      "excellently",
+      1.7074109514945324
+    ],
+    [
+      "first rate",
+      1.6984999779970509
+    ],
+    [
+      "raoul walsh",
+      1.655786967230678
+    ]
+  ],
+  "negative_terms": [
+    [
+      "this turkey",
+      -2.83924219416998
+    ],
+    [
+      "what disappointment",
+      -2.7803820464981
+    ],
+    [
+      "not recommend",
+      -2.6668231429090987
+    ],
+    [
+      "save this",
+      -2.625675554813782
+    ],
+    [
+      "is lame",
+      -2.5012726323668493
+    ],
+    [
+      "this trash",
+      -2.4619196359886875
+    ],
+    [
+      "disappointing film",
+      -2.4288993573081252
+    ],
+    [
+      "how not",
+      -2.3926257075491826
+    ],
+    [
+      "save your",
+      -2.3872416937912653
+    ],
+    [
+      "worst movie",
+      -2.3734389904574495
+    ],
+    [
+      "and uninteresting",
+      -2.3331134741989925
+    ],
+    [
+      "forgettable",
+      -2.3263547473610884
+    ],
+    [
+      "fails on",
+      -2.32023115447717
+    ],
+    [
+      "me sick",
+      -2.3078489140329284
+    ],
+    [
+      "leaden",
+      -2.196116008340464
+    ]
+  ],
+  "reloaded_examples": [
+    [
+      "Excellent movie with brilliant acting.",
+      1
+    ],
+    [
+      "This was not good at all.",
+      0
+    ]
+  ]
+}

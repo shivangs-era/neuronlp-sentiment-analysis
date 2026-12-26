@@ -59,3 +59,12 @@ Bag-of-words features count terms but do not preserve full ordering and context.
 - [scikit-learn CountVectorizer](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html)
 - [scikit-learn LogisticRegression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 - [SkillMe Machine Learning program](https://www.skill-me-intern.in/internships/machine-learning)
+
+
+## Weeks 2–4: expanded NeuroNLP project
+
+The next project milestones are available as a tested, AI-assisted development/reference implementation, pending personal review and program approval.
+
+- [Week 2 evaluation](milestones/README_week2.md): four classical variants, fixed 9,916-review held-out test, validation-selected NB-weighted bigram logistic regression **91.74% accuracy** and macro F1 **91.74%**. See [report notebook](milestones/NeuroNLP_Week2_Report.ipynb) and [comparison chart](milestones/charts/week2-comparison.svg).
+- [Week 3 app and Week 4 comparison](milestones/APP_README.md): Streamlit single-review and CSV modes, model feature evidence, two-model comparison, six automated tests passed and 20 real CSV rows tested. The fixed 300-review capstone compares classical NB-weighted LR (89.00%, 2.20 ms/review) against DistilBERT SST-2 (85.33%, 608.91 ms/review) in this CPU run. See [benchmark chart](milestones/charts/week4-comparison.svg).
+- [Reproduce training](milestones/week2_repro.py), [app code](milestones/app.py), [capstone benchmark](milestones/week4.py), [tests](milestones/test_app.py). Generate the trained model locally; raw dataset text, serialized model weights and credentials are not committed. A live demo recording and milestone review are still pending.
