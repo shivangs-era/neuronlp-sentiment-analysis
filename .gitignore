@@ -1,6 +1,33 @@
 IMDB Dataset.csv
 *.zip
-*.joblib
 .ipynb_checkpoints/
 __pycache__/
 .env
+
+# Local data, models, notebook caches and reruns
+.venv/
+private/
+runs/
+models/
+data/
+*.npy
+*.npz
+*.pkl
+*.parquet
+*.joblib
+*.log
+*.pyc
+**/five_errors.csv
+**/my_reviews.csv
+**/sentiment-results.csv
+**/*_checkpoint.json
+**/feature_sets.json.gz
+**/fresh_run/
+**/fresh_comparison/
+**/independent_refit/
+**/.streamlit/secrets.toml
+.ruff_cache/
+recordings/
+capture/
+external_run.json
+artifact_check.json

@@ -1,0 +1,21 @@
+{
+  "experiment": "stopword",
+  "csv_sha256": "dfc447764f82be365fa9c2beef4e8df89d3919e3da95f5088004797d79695aa2",
+  "development": 31728,
+  "validation_pool": 7932,
+  "test_evaluations": 0,
+  "result": {
+    "keep": {
+      "n": 7932,
+      "correct": 6912,
+      "accuracy": 0.8714069591527988,
+      "macro_f1": 0.871390401720441
+    },
+    "english": {
+      "n": 7932,
+      "correct": 6869,
+      "accuracy": 0.8659858799798286,
+      "macro_f1": 0.8659614888600182
+    }
+  }
+}

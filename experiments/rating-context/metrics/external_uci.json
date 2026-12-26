@@ -1,0 +1,156 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/331/sentiment+labelled+sentences",
+  "protocol": "Frozen binary predictions. UCI Amazon and Yelp only. All lengths. Normalized deduplication and IMDb exact-match exclusion. No tuning.",
+  "digests": {
+    "classic": "d13a009a2e79b5aa09c35a4ec9659d58a37b659bf4311fc0f894f610704b892d",
+    "context": "75279a3ef5f296bb0dcf7e1e70e1dd8474360d166cd5e743ea76afbb0afedf16",
+    "uci": "afc26626d710899948693e1a61405dce197f57ffa719fa1130d346b4cc095343",
+    "imdb": "dfc447764f82be365fa9c2beef4e8df89d3919e3da95f5088004797d79695aa2"
+  },
+  "original_models": true,
+  "input": 2000,
+  "removed": {
+    "empty": 0,
+    "imdb_exact": 0,
+    "conflicting_labels": 0,
+    "duplicate": 23
+  },
+  "retained": 1977,
+  "rating_detected": 0,
+  "below_three_words": 84,
+  "week2": {
+    "amazon": {
+      "n": 983,
+      "correct": 729,
+      "accuracy": 0.7416073245167853,
+      "macro_f1": 0.7360208914827031,
+      "confusion": [
+        [
+          293,
+          201
+        ],
+        [
+          53,
+          436
+        ]
+      ]
+    },
+    "yelp": {
+      "n": 994,
+      "correct": 749,
+      "accuracy": 0.7535211267605634,
+      "macro_f1": 0.7463617550229287,
+      "confusion": [
+        [
+          291,
+          204
+        ],
+        [
+          41,
+          458
+        ]
+      ]
+    },
+    "pooled": {
+      "n": 1977,
+      "correct": 1478,
+      "accuracy": 0.7475973697521497,
+      "macro_f1": 0.7412350498855191,
+      "confusion": [
+        [
+          584,
+          405
+        ],
+        [
+          94,
+          894
+        ]
+      ]
+    }
+  },
+  "context": {
+    "amazon": {
+      "n": 983,
+      "correct": 755,
+      "accuracy": 0.768056968463886,
+      "macro_f1": 0.7671603460742513,
+      "confusion": [
+        [
+          347,
+          147
+        ],
+        [
+          81,
+          408
+        ]
+      ]
+    },
+    "yelp": {
+      "n": 994,
+      "correct": 791,
+      "accuracy": 0.795774647887324,
+      "macro_f1": 0.7947273383893102,
+      "confusion": [
+        [
+          360,
+          135
+        ],
+        [
+          68,
+          431
+        ]
+      ]
+    },
+    "pooled": {
+      "n": 1977,
+      "correct": 1546,
+      "accuracy": 0.78199291856348,
+      "macro_f1": 0.7810167034814018,
+      "confusion": [
+        [
+          707,
+          282
+        ],
+        [
+          149,
+          839
+        ]
+      ]
+    }
+  },
+  "paired": {
+    "amazon": {
+      "fixed": 66,
+      "new_errors": 40,
+      "net": 26,
+      "delta_percentage_points": 2.644964394710071,
+      "paired_bootstrap_95_pp": [
+        0.6103763987792472,
+        4.679552390640895
+      ],
+      "exact_mcnemar_p": 0.01477941051703841
+    },
+    "yelp": {
+      "fixed": 83,
+      "new_errors": 41,
+      "net": 42,
+      "delta_percentage_points": 4.225352112676056,
+      "paired_bootstrap_95_pp": [
+        2.0120724346076457,
+        6.438631790744467
+      ],
+      "exact_mcnemar_p": 0.000203788740361683
+    },
+    "pooled": {
+      "fixed": 149,
+      "new_errors": 81,
+      "net": 68,
+      "delta_percentage_points": 3.43955488113303,
+      "paired_bootstrap_95_pp": [
+        1.9726858877086495,
+        4.90642387455741
+      ],
+      "exact_mcnemar_p": 8.649652801163994e-06
+    }
+  }
+}

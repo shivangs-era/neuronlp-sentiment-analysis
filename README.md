@@ -1,84 +1,59 @@
-# NeuroNLP | IMDB Sentiment Classifier
+# NeuroNLP · Sentiment Studio
 
-**SkillMe Machine Learning track · NeuroNLP project**
+Shivang Singh · SkillMe Machine Learning
 
-A binary sentiment classification project for movie reviews, progressing from a word-count baseline to weighted word pairs, an interactive Streamlit application, a transformer comparison, and a separate rating-aware experiment.
+How does a classifier handle a review that praises the acting and gives the film 3/10? NeuroNLP starts with word counts, tests word pairs, and puts the selected classifier next to DistilBERT in a Streamlit app. A separate experiment studies ratings and mixed opinions.
 
-## Results at a glance
+[Watch the 49.64-second recorded demo](milestones/evidence/NeuroNLP_Demo.mp4) · [Run the app](milestones/APP_README.md) · [Check the numbers](milestones/verification/audit.json)
 
-| Stage | Accuracy on the same 9,916-review split |
-| --- | ---: |
-| Week 1: word-count baseline | 87.49% |
-| Week 2: NB-weighted unigram/bigram logistic regression | 91.74% |
-| Follow-up: rating and local-context model | **92.58% (exploratory)** |
+![Single-review prediction with the strongest positive and negative contributions](milestones/evidence/NeuroNLP_Single.png)
 
-The follow-up was driven by previously examined errors, so its test result is not a fresh independent benchmark. The original milestones remain unchanged.
+## Recorded results
 
-## Dataset
+| Experiment | Evaluation | Correct | Accuracy | Macro F1 |
+|---|---|---:|---:|---:|
+| [Week 1 word counts](NeuroNLP_Week1_Evaluated.ipynb) | IMDb test | 8,676 / 9,916 | 87.49% | 87.49% |
+| [Week 2 NB-weighted logistic regression](milestones/README_week2.md) | Same test | 9,097 / 9,916 | 91.74% | 91.74% |
+| [Rating and context follow-up](experiments/rating-context/README.md) | Reused IMDb test, exploratory | 9,180 / 9,916 | 92.58% | 92.58% |
+| [Week 4 classical model](milestones/APP_README.md) | Fixed test subset | 267 / 300 | 89.00% | 88.98% |
+| [Week 4 DistilBERT SST-2](milestones/APP_README.md) | Same 300 | 256 / 300 | 85.33% | 85.32% |
 
-- [IMDB Dataset of 50K Movie Reviews (Kaggle)](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews)
-- 50,000 reviews: 25,000 positive and 25,000 negative; no missing review or label values.
-- 418 exact duplicate raw reviews were detected. After cleaning and removing duplicate normalized text, 49,576 usable reviews remained.
-- A stratified 80/20 split (`random_state=42`) yielded 39,660 training reviews and 9,916 test reviews. This randomized split differs from the original benchmark's predefined split.
+The app uses the Week 2 classifier. Reviewing five test errors inspired the follow-up. The 92.58% is descriptive because those test cases helped shape the design. On a separate [UCI Amazon and Yelp transfer test](experiments/rating-context/metrics/external_uci.json), the frozen Week 2 and follow-up models scored 74.76% and 78.20% on 1,977 sentences. These short product and restaurant comments measure a different task.
 
-## Approach
+## Data and baseline
 
-1. Inspect label balance and review length distribution.
-2. Lowercase text, remove HTML line breaks and replace punctuation with spaces; normalize whitespace.
-3. Map positive labels to 1 and negative labels to 0. Remove duplicate normalized text before splitting to avoid identical text across train and test.
-4. Fit `CountVectorizer(max_features=10000)` on training text only, then transform held-out test text.
-5. Train `LogisticRegression(max_iter=1000, random_state=42)` and evaluate on the untouched test partition.
+The [Kaggle IMDb 50K CSV](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) has 25,000 reviews per label, zero missing review or sentiment values and 418 repeated raw reviews. Normalizing and removing 424 duplicate rows leaves 49,576. No normalized review appears on both sides of the split. This check does not rule out near duplicates or reviews of the same film.
 
-## Results
+1. Inspect three reviews locally. Plot class counts and word lengths.
+2. Lowercase, replace HTML break tags and ASCII punctuation with spaces, then collapse whitespace. Ten rows matched a broader tag-like pattern. The notebook includes a separate HTML parser check that leaves the historical pipeline intact.
+3. Encode negative as 0 and positive as 1. Use a stratified 80/20 split with seed 42. This gives 39,660 training reviews and 9,916 test reviews. The randomized split differs from the [Stanford benchmark](https://ai.stanford.edu/~amaas/data/sentiment/).
+4. Fit [CountVectorizer](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html) with 10,000 features on training text. Transform test text with the same vocabulary. Fit [logistic regression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html) with 1,000 maximum iterations and seed 42.
+5. Inspect the [baseline metrics](metrics.json). The model misclassified 641 negative and 599 positive reviews. Bag-of-words loses word order and can miss negation.
 
-| Metric | Value |
-| --- | ---: |
-| Held-out accuracy | 87.49% |
-| Correct predictions | 8,676 / 9,916 |
-| Incorrect predictions | 1,240 |
-| Macro F1 | 0.8749 |
-| Positive recall | 87.96% |
-| Negative recall | 87.02% |
+The [five demonstrations](user_examples.json) were prepared with AI assistance at Shivang’s request. All five matched the intended labels in the archived run. The negative score on “This movie was not good at all” was only 53.51%. The examples are a sanity check. They do not establish independent authorship or estimate performance on new reviews.
 
-![Confusion matrix](confusion-matrix.png)
-
-![Label balance](class-balance.png)
-
-![Review length distribution](review-lengths.png)
-
-The five review sentences supplied by Shivang (drafted with AI assistance) were all classified correctly. The sentence “This movie was not good at all” was classified as negative with a model probability of 0.5351 for the negative label, close to the decision boundary. These five examples are a sanity check, not a representative accuracy estimate.
+![Class balance](class-balance.png)
+![Review lengths](review-lengths.png)
+![Week 1 confusion matrix](confusion-matrix.png)
 
 ## Reproduce
 
-1. Open `NeuroNLP_Week1_Evaluated.ipynb` in [Google Colab](https://colab.research.google.com/) or a local Jupyter runtime.
-2. Use a CPU runtime. Install `requirements.txt` if working locally.
-3. Allow the notebook to download the public Kaggle dataset with KaggleHub, or download `IMDB Dataset.csv` from the dataset page and place it in the notebook's working directory.
-4. Restart the kernel and run all cells in order. The notebook records the observed package versions and actual results; slightly different library versions may change results.
-5. Inspect the three review examples locally. The saved notebook omits full third-party review excerpts from its outputs. Do not redistribute the raw dataset or share credentials.
+Use Python 3.12 in a virtual environment. From the repository root, run the following command.
 
-Recorded baseline environment: pandas 2.2.3 and scikit-learn 1.8.0. The notebook documents its development and evaluation provenance.
+```bash
+python -m pip install -r requirements.txt
+```
 
-## Limitations and next steps
+Open the [Week 1 notebook](NeuroNLP_Week1_Evaluated.ipynb) in Jupyter or [Google Colab](https://colab.research.google.com/). Use a CPU runtime. Place the original `IMDB Dataset.csv` beside it or use the KaggleHub fallback. Restart the kernel and run all cells in order. If using the optional personal exercise, place five self-written reviews and their intended labels in the ignored `my_reviews.csv` before execution. Keep raw IMDb outputs private when saving a rerun.
 
-Bag-of-words features count terms but do not preserve full ordering and context. The near-boundary negation example is a useful case for investigating word bigrams. Week 2 will compare feature representations using training/validation data, keeping the test partition separate from tuning. The reported 87.49% is the baseline for this specific split, not a directly comparable official IMDB benchmark score.
+The audit used a local CSV and separate fresh IPython kernels. Week 1 retraining got 8,677 correct (87.51%), one more than the archived run. The precise reason for the difference is unresolved. An independent Week 2 fit got 9,094 correct (91.71%). The archived classifier reproduced **all 9,916** Week 2 predictions. See [why fresh fits can differ](milestones/README_week2.md).
 
-## References
+- [Week 2 training and model selection](milestones/README_week2.md) includes a [report notebook](milestones/NeuroNLP_Week2_Report.ipynb), classification report, error review and charts.
+- [Weeks 3 and 4](milestones/APP_README.md) cover local setup, clickable examples, a batch download, screenshots, transformer comparison, timing and tests.
+- [Rating and context](experiments/rating-context/README.md) documents the separate experiment, validation and transfer protocols, limitations and replay options.
 
-- Maas, A. L. et al. (2011). [Learning Word Vectors for Sentiment Analysis](https://aclanthology.org/P11-1015/). ACL.
-- [Original project and dataset details](https://ai.stanford.edu/~amaas/data/sentiment/)
-- [scikit-learn CountVectorizer](https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html)
-- [scikit-learn LogisticRegression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
-- [SkillMe Machine Learning program](https://www.skill-me-intern.in/internships/machine-learning)
+The code, demonstrations, testing, documentation and automated recording were AI-assisted. Personal reflections belong to the student. No raw dataset, trained weights, private error files or account details are included.
 
+## Sources
 
-## Weeks 2–4: expanded NeuroNLP project
-
-The next project milestones are available as a tested, AI-assisted development/reference implementation, pending personal review and program approval.
-
-- [Week 2 evaluation](milestones/README_week2.md): four classical variants, fixed 9,916-review held-out test, validation-selected NB-weighted bigram logistic regression **91.74% accuracy** and macro F1 **91.74%**. See [report notebook](milestones/NeuroNLP_Week2_Report.ipynb) and [comparison chart](milestones/charts/week2-comparison.svg).
-- [Week 3 app and Week 4 comparison](milestones/APP_README.md): Streamlit single-review and CSV modes, model feature evidence, two-model comparison, six automated tests passed and 20 real CSV rows tested. The fixed 300-review capstone compares classical NB-weighted LR (89.00%, 2.20 ms/review) against DistilBERT SST-2 (85.33%, 608.91 ms/review) in this CPU run. See [benchmark chart](milestones/charts/week4-comparison.svg).
-- [Reproduce training](milestones/week2_repro.py), [app code](milestones/app.py), [capstone benchmark](milestones/week4.py), [tests](milestones/test_app.py). Generate the trained model locally; raw dataset text, serialized model weights and credentials are not committed. A live demo recording and milestone review are still pending.
-
-## Follow-up: rating and mixed-opinion experiment
-
-[Experiment code, evaluation and reproduction instructions](experiments/rating-context/README.md). The original cleaner made `3/10` and `9/10` indistinguishable to the tokenizer. The follow-up preserves explicit ratings and learns to combine evidence from full reviews, contrast phrases and conclusions. It recorded **92.58%** accuracy (9,180/9,916), compared with 91.74% (9,097/9,916) for the saved Week 2 model. It fixed 190 errors and introduced 107, a net gain of 83 correct predictions; three of five previously reviewed errors were corrected. Validation macro F1 was 92.55%. A second refit from archived training vocabularies reproduced every recorded metric, and all five preprocessing regression tests passed. This is an exploratory follow-up on the same previously examined test split, not an independent generalization claim or a replacement for the milestone model. The next step is evaluation on fresh unseen data.
+[Maas et al., ACL 2011](https://aclanthology.org/P11-1015/) · [Wang and Manning, ACL 2012](https://aclanthology.org/P12-2018/) · [SkillMe Machine Learning](https://www.skill-me-intern.in/internships/machine-learning)

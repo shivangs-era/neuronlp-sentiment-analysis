@@ -1,0 +1,28 @@
+{
+  "experiment": "embeddings",
+  "csv_sha256": "dfc447764f82be365fa9c2beef4e8df89d3919e3da95f5088004797d79695aa2",
+  "development": 31728,
+  "validation_pool": 7932,
+  "test_evaluations": 0,
+  "result": {
+    "checkpoint": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+    "revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+    "train": 1200,
+    "validation": 300,
+    "subsample": "Stratified training and validation subsets, seed 23. Each logistic head uses C=1.",
+    "features": "Frozen SST-2 DistilBERT mean over non-padding tokens including special tokens. 128 tokens maximum. Unit norm.",
+    "dimensions": 768,
+    "embedding_lr": {
+      "n": 300,
+      "correct": 255,
+      "accuracy": 0.85,
+      "macro_f1": 0.8491131204524371
+    },
+    "tfidf_bigram_lr_full_text": {
+      "n": 300,
+      "correct": 256,
+      "accuracy": 0.8533333333333334,
+      "macro_f1": 0.8523886205045625
+    }
+  }
+}

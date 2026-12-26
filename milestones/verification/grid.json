@@ -1,0 +1,47 @@
+{
+  "experiment": "grid",
+  "csv_sha256": "dfc447764f82be365fa9c2beef4e8df89d3919e3da95f5088004797d79695aa2",
+  "development": 31728,
+  "validation_pool": 7932,
+  "test_evaluations": 0,
+  "result": {
+    "metric": "macro_f1",
+    "cv": "3 shuffled stratified folds on development only, seed 17",
+    "candidates": [
+      {
+        "lr__C": 1.0,
+        "tfidf__min_df": 2,
+        "mean": 0.8983298467839385,
+        "sd": 0.0028199745413442843
+      },
+      {
+        "lr__C": 1.0,
+        "tfidf__min_df": 5,
+        "mean": 0.8988336248238861,
+        "sd": 0.003157203901799395
+      },
+      {
+        "lr__C": 10.0,
+        "tfidf__min_df": 2,
+        "mean": 0.9071692416588837,
+        "sd": 0.002468467219317782
+      },
+      {
+        "lr__C": 10.0,
+        "tfidf__min_df": 5,
+        "mean": 0.9058433938132987,
+        "sd": 0.0029247790376968597
+      }
+    ],
+    "chosen": {
+      "lr__C": 10.0,
+      "tfidf__min_df": 2
+    },
+    "validation": {
+      "n": 7932,
+      "correct": 7252,
+      "accuracy": 0.9142713061018659,
+      "macro_f1": 0.9142602678136273
+    }
+  }
+}

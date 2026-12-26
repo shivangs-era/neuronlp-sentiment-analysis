@@ -2,3 +2,6 @@
 streamlit==1.69.0
 transformers==5.27.1
 safetensors==0.8.0
+altair==6.4.0
+# Install CPU PyTorch from its official wheel index first. See APP_README.md.
+torch==2.16.0

@@ -1,0 +1,1092 @@
+{
+  "date_ist": "2026-12-26",
+  "reviewed_commit": "4637354730bd7529be0cdb68f646b477899ef896",
+  "runtime": {
+    "python": "3.12.16",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "joblib": "1.5.3",
+      "torch": "2.16.0+cpu",
+      "transformers": "5.27.1",
+      "safetensors": "0.8.0",
+      "streamlit": "1.69.0",
+      "altair": "6.4.0",
+      "playwright": "1.62.0",
+      "threadpoolctl": "3.6.0",
+      "ipykernel": "7.4.0",
+      "nbformat": "5.11.1",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "notebooks": [
+    {
+      "notebook": "NeuroNLP_Week1_Evaluated.ipynb",
+      "execution": "Fresh ipykernel InProcessKernelManager in its own Python process, run_cell sequentially, local CSV or report files",
+      "code_cells": 9,
+      "completed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "seconds": 21.08,
+      "accuracy": 0.8750504235578862,
+      "matrix": [
+        [
+          4299,
+          640
+        ],
+        [
+          599,
+          4378
+        ]
+      ],
+      "train_shape": [
+        39660,
+        10000
+      ],
+      "test_shape": [
+        9916,
+        10000
+      ],
+      "label_matches": 5,
+      "positive_scores": [
+        0.929,
+        0.025,
+        0.892,
+        0.162,
+        0.465
+      ]
+    },
+    {
+      "notebook": "NeuroNLP_Week2_Report.ipynb",
+      "execution": "Fresh ipykernel InProcessKernelManager in its own Python process, run_cell sequentially, local CSV or report files",
+      "code_cells": 6,
+      "completed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seconds": 0.03,
+      "chosen": "NB-weighted bigram LR",
+      "report_only": true
+    },
+    {
+      "notebook": "NeuroNLP_Week1_Evaluated.ipynb",
+      "execution": "Fresh ipykernel InProcessKernelManager in its own Python process, run_cell sequentially, local CSV or report files",
+      "code_cells": 11,
+      "completed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "seconds": 22.78,
+      "accuracy": 0.8750504235578862,
+      "matrix": [
+        [
+          4299,
+          640
+        ],
+        [
+          599,
+          4378
+        ]
+      ],
+      "train_shape": [
+        39660,
+        10000
+      ],
+      "test_shape": [
+        9916,
+        10000
+      ],
+      "label_matches": 5,
+      "positive_scores": [
+        0.929,
+        0.025,
+        0.892,
+        0.162,
+        0.465
+      ]
+    },
+    {
+      "notebook": "NeuroNLP_Week2_Report.ipynb",
+      "execution": "Fresh ipykernel InProcessKernelManager in its own Python process, run_cell sequentially, local CSV or report files",
+      "code_cells": 6,
+      "completed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seconds": 0.02,
+      "chosen": "NB-weighted bigram LR",
+      "report_only": true
+    },
+    {
+      "notebook": "NeuroNLP_Week2_Report.ipynb",
+      "execution": "Fresh ipykernel InProcessKernelManager in its own Python process, run_cell sequentially, local CSV or report files",
+      "code_cells": 6,
+      "completed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seconds": 0.05,
+      "chosen": "NB-weighted bigram LR",
+      "report_only": true
+    }
+  ],
+  "notebook_order": [
+    "original baseline",
+    "original report",
+    "revised baseline and extra checks",
+    "revised report on archived results",
+    "new report copy on fresh-fit results"
+  ],
+  "week1_archived": {
+    "accuracy": 0.8749495764421138,
+    "source_rows": 50000,
+    "unique_rows": 49576,
+    "train_rows": 39660,
+    "test_rows": 9916,
+    "duplicates_raw": 418,
+    "duplicates_clean_removed": 424,
+    "class_counts": {
+      "positive": 25000,
+      "negative": 25000
+    },
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3",
+    "classification_report": {
+      "negative": {
+        "precision": 0.8776802123749234,
+        "recall": 0.8702166430451509,
+        "f1-score": 0.8739324928832859,
+        "support": 4939.0
+      },
+      "positive": {
+        "precision": 0.8722853157999602,
+        "recall": 0.8796463733172594,
+        "f1-score": 0.8759503801520608,
+        "support": 4977.0
+      },
+      "accuracy": 0.8749495764421138,
+      "macro avg": {
+        "precision": 0.8749827640874418,
+        "recall": 0.8749315081812051,
+        "f1-score": 0.8749414365176733,
+        "support": 9916.0
+      },
+      "weighted avg": {
+        "precision": 0.8749724269520118,
+        "recall": 0.8749495764421138,
+        "f1-score": 0.8749453029817824,
+        "support": 9916.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        4298,
+        641
+      ],
+      [
+        599,
+        4378
+      ]
+    ]
+  },
+  "week2_archived": {
+    "split": {
+      "train": 39660,
+      "test": 9916,
+      "validation": 7932,
+      "seed": 42
+    },
+    "chosen": "NB-weighted bigram LR",
+    "best_required_tfidf_variant": "Bigram LR",
+    "report": {
+      "negative": {
+        "precision": 0.9235197368421053,
+        "recall": 0.909495849362219,
+        "f1-score": 0.9164541466897889,
+        "support": 4939.0
+      },
+      "positive": {
+        "precision": 0.911520190023753,
+        "recall": 0.9252561784207354,
+        "f1-score": 0.9183368232126832,
+        "support": 4977.0
+      },
+      "accuracy": 0.9174062121823315,
+      "macro avg": {
+        "precision": 0.9175199634329292,
+        "recall": 0.9173760138914773,
+        "f1-score": 0.917395484951236,
+        "support": 9916.0
+      },
+      "weighted avg": {
+        "precision": 0.9174969711588722,
+        "recall": 0.9174062121823315,
+        "f1-score": 0.9173990923386841,
+        "support": 9916.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        4492,
+        447
+      ],
+      [
+        372,
+        4605
+      ]
+    ],
+    "validation": [
+      {
+        "model": "Unigram LR",
+        "validation_accuracy": 0.8977559253656077,
+        "validation_macro_f1": 0.8977336749072201,
+        "train_seconds": 96.94473669799999
+      },
+      {
+        "model": "Bigram LR",
+        "validation_accuracy": 0.9130105900151286,
+        "validation_macro_f1": 0.9129944602142661,
+        "train_seconds": 152.83304135500003
+      },
+      {
+        "model": "Bigram NB",
+        "validation_accuracy": 0.8850226928895613,
+        "validation_macro_f1": 0.8850226636502718,
+        "train_seconds": 155.82538995200002
+      },
+      {
+        "model": "NB-weighted bigram LR",
+        "validation_accuracy": 0.916036308623298,
+        "validation_macro_f1": 0.9160308420605829,
+        "train_seconds": 112.69226280699999
+      }
+    ],
+    "test": [
+      {
+        "model": "Unigram LR",
+        "test_accuracy": 0.9006655909640984,
+        "test_macro_f1": 0.9006535867936969,
+        "selected": false
+      },
+      {
+        "model": "Bigram LR",
+        "test_accuracy": 0.9149858814037919,
+        "test_macro_f1": 0.9149736359609795,
+        "selected": false
+      },
+      {
+        "model": "Bigram NB",
+        "test_accuracy": 0.8942113755546591,
+        "test_macro_f1": 0.8942062530171819,
+        "selected": false
+      },
+      {
+        "model": "NB-weighted bigram LR",
+        "test_accuracy": 0.9174062121823315,
+        "test_macro_f1": 0.917395484951236,
+        "selected": true
+      }
+    ]
+  },
+  "week2_refit": {
+    "split": {
+      "train": 39660,
+      "test": 9916,
+      "validation": 7932,
+      "seed": 42
+    },
+    "chosen": "NB-weighted bigram LR",
+    "best_required_tfidf_variant": "Bigram LR",
+    "report": {
+      "negative": {
+        "precision": 0.9219102275056364,
+        "recall": 0.910710670176149,
+        "f1-score": 0.9162762273375433,
+        "support": 4939.0
+      },
+      "positive": {
+        "precision": 0.912447885646218,
+        "recall": 0.9234478601567209,
+        "f1-score": 0.9179149191132414,
+        "support": 4977.0
+      },
+      "accuracy": 0.9171036708350141,
+      "macro avg": {
+        "precision": 0.9171790565759272,
+        "recall": 0.917079265166435,
+        "f1-score": 0.9170955732253924,
+        "support": 9916.0
+      },
+      "weighted avg": {
+        "precision": 0.9171609258281127,
+        "recall": 0.9171036708350141,
+        "f1-score": 0.9170987131148375,
+        "support": 9916.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        4498,
+        441
+      ],
+      [
+        381,
+        4596
+      ]
+    ],
+    "validation": [
+      {
+        "model": "Unigram LR",
+        "validation_accuracy": 0.8977559253656077,
+        "validation_macro_f1": 0.8977336749072201,
+        "train_seconds": 5.793503536999992
+      },
+      {
+        "model": "Bigram LR",
+        "validation_accuracy": 0.9142713061018659,
+        "validation_macro_f1": 0.9142602678136273,
+        "train_seconds": 23.830066962000046
+      },
+      {
+        "model": "Bigram NB",
+        "validation_accuracy": 0.8852748361069087,
+        "validation_macro_f1": 0.8852748361069087,
+        "train_seconds": 23.76993155599996
+      },
+      {
+        "model": "NB-weighted bigram LR",
+        "validation_accuracy": 0.9166666666666666,
+        "validation_macro_f1": 0.9166610702605698,
+        "train_seconds": 23.99754041199992
+      }
+    ],
+    "test": [
+      {
+        "model": "Unigram LR",
+        "test_accuracy": 0.9006655909640984,
+        "test_macro_f1": 0.9006535867936969,
+        "selected": false
+      },
+      {
+        "model": "Bigram LR",
+        "test_accuracy": 0.9165994352561517,
+        "test_macro_f1": 0.9165857524667629,
+        "selected": false
+      },
+      {
+        "model": "Bigram NB",
+        "test_accuracy": 0.8939088342073417,
+        "test_macro_f1": 0.8939035470296237,
+        "selected": false
+      },
+      {
+        "model": "NB-weighted bigram LR",
+        "test_accuracy": 0.9171036708350141,
+        "test_macro_f1": 0.9170955732253924,
+        "selected": true
+      }
+    ]
+  },
+  "verification": {
+    "data": {
+      "raw_rows": 50000,
+      "sentiments": {
+        "positive": 25000,
+        "negative": 25000
+      },
+      "null_cells": 0,
+      "raw_duplicates": 418,
+      "normalized_duplicates": 424,
+      "conflicting_groups": 0,
+      "empty": 0,
+      "other_tag_pattern_rows": 10,
+      "train": 39660,
+      "test": 9916,
+      "train_test_text_overlap": 0,
+      "development_validation_overlap": 0,
+      "development_folds": [
+        {
+          "fit": 23796,
+          "held": 7932,
+          "overlap": 0
+        },
+        {
+          "fit": 23796,
+          "held": 7932,
+          "overlap": 0
+        },
+        {
+          "fit": 23796,
+          "held": 7932,
+          "overlap": 0
+        },
+        {
+          "fit": 23796,
+          "held": 7932,
+          "overlap": 0
+        }
+      ],
+      "training_folds": [
+        {
+          "fit": 29745,
+          "held": 9915,
+          "overlap": 0
+        },
+        {
+          "fit": 29745,
+          "held": 9915,
+          "overlap": 0
+        },
+        {
+          "fit": 29745,
+          "held": 9915,
+          "overlap": 0
+        },
+        {
+          "fit": 29745,
+          "held": 9915,
+          "overlap": 0
+        }
+      ]
+    },
+    "week2": {
+      "model_sha256": "d13a009a2e79b5aa09c35a4ec9659d58a37b659bf4311fc0f894f610704b892d",
+      "reloaded_predictions_match_public": 9916,
+      "reloaded_predictions_match_private": 9916,
+      "correct": 9097,
+      "confusion": [
+        [
+          4492,
+          447
+        ],
+        [
+          372,
+          4605
+        ]
+      ],
+      "confirmed_feature_weights": 30,
+      "refit_disagreements": 41,
+      "exclusive_terms_each": 8099,
+      "differing_terms_document_frequency_histogram": {
+        "5": 16198
+      },
+      "sample_true": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sample_classical": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "rating": {
+      "rating_example_classic": [
+        0.5406321137460265,
+        0.5406321137460265
+      ],
+      "rating_example_context": [
+        0.042710386374459126,
+        0.9783099542377869
+      ],
+      "sample_context": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "rating_rows": 885,
+      "several_ratings": 60,
+      "disagree_ratings": 13,
+      "labels_changed_zeroing_rating_channels": 45,
+      "rating_rows_with_signals": {
+        "n": 885,
+        "correct": 862,
+        "accuracy": 0.9740112994350283,
+        "macro_f1": 0.9739212654111805,
+        "confusion": [
+          [
+            405,
+            12
+          ],
+          [
+            11,
+            457
+          ]
+        ]
+      },
+      "rating_rows_without_channels": {
+        "n": 885,
+        "correct": 837,
+        "accuracy": 0.9457627118644067,
+        "macro_f1": 0.9455819959417082,
+        "confusion": [
+          [
+            393,
+            24
+          ],
+          [
+            24,
+            444
+          ]
+        ]
+      },
+      "explanation": "Diagnostic only. The frozen head receives zeros for the four rating channels. Text features remain unchanged."
+    },
+    "week4": {
+      "identical_sample_order": true,
+      "inputs_over_512": 38,
+      "max_tokens_including_special": 1525
+    }
+  },
+  "app_original_tests": {
+    "passed": 6,
+    "tests": [
+      "test_bad_uploads",
+      "test_batch",
+      "test_compare_real_transformer",
+      "test_feature_evidence",
+      "test_input_validation",
+      "test_streamlit_entrypoint"
+    ]
+  },
+  "app_revised_tests": {
+    "passed": 14,
+    "tests": [
+      "test_all_invalid_rows",
+      "test_bad_uploads",
+      "test_batch",
+      "test_bounds",
+      "test_compare_real_transformer",
+      "test_compare_validates_and_falls_back",
+      "test_csv_records_preserved",
+      "test_download_sanitizes_headers_and_cells",
+      "test_example_replacement_and_isolation",
+      "test_feature_evidence",
+      "test_feature_sum_matches_logit",
+      "test_input_validation",
+      "test_reject_bad_row_width_and_headers",
+      "test_streamlit_entrypoint"
+    ]
+  },
+  "browser_test": {
+    "backend": "local Streamlit",
+    "sample": "20 locked IMDb test reviews, sample seed 42",
+    "row_count": 20,
+    "positive": 9,
+    "negative": 11,
+    "skipped": 0,
+    "labels_matching_direct_model": 20,
+    "scores_matching_within_1e_12": 20,
+    "row_order_verified": true,
+    "rejected_single_word_counts": [
+      0,
+      2,
+      15001
+    ],
+    "malformed_csv_rejected": true,
+    "blank_and_short_marked_skipped": true,
+    "text_column_selected": true,
+    "stale_download_cleared_on_file_and_column_changes": true,
+    "comparison_words": 2800,
+    "comparison_real_outputs": 2,
+    "private_text_recorded": false,
+    "chromium": "158.0.8127.0"
+  },
+  "capstone": {
+    "description": "Times on the same 300 inputs. Sample order, accuracy, macro F1 and number of disagreements matched in both reruns. Timing is machine-specific.",
+    "archive": [
+      {
+        "model": "Selected classical classifier",
+        "accuracy": 0.89,
+        "macro_f1": 0.889793055849317,
+        "ms_per_review": 2.197367530000065
+      },
+      {
+        "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+        "accuracy": 0.8533333333333334,
+        "macro_f1": 0.8532289628180039,
+        "ms_per_review": 608.9074466833335
+      }
+    ],
+    "original_script_rerun": [
+      {
+        "model": "Selected classical classifier",
+        "accuracy": 0.89,
+        "macro_f1": 0.889793055849317,
+        "ms_per_review": 0.7103505033332643
+      },
+      {
+        "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+        "accuracy": 0.8533333333333334,
+        "macro_f1": 0.8532289628180039,
+        "ms_per_review": 191.6261628766667
+      }
+    ],
+    "revised_script_rerun": [
+      {
+        "model": "Selected classical classifier",
+        "accuracy": 0.89,
+        "macro_f1": 0.889793055849317,
+        "ms_per_review": 0.7780629533340289
+      },
+      {
+        "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+        "accuracy": 0.8533333333333334,
+        "macro_f1": 0.8532289628180039,
+        "ms_per_review": 202.05078801333306
+      }
+    ],
+    "n": 300,
+    "revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+    "seed": 42,
+    "disagreements": 47,
+    "paired_counts_derived_from_binary_totals": {
+      "both_right": 238,
+      "classic_only": 29,
+      "distilbert_only": 18,
+      "both_wrong": 15,
+      "exact_mcnemar_two_sided": 0.14386508844054896
+    }
+  },
+  "capture": {
+    "public_demo_rows_downloaded": 5,
+    "screenshots": 3,
+    "examples_only": true,
+    "wall_seconds": 50.85031256399998,
+    "chromium": "158.0.8127.0",
+    "video": {
+      "codec_name": "h264",
+      "width": 1360,
+      "height": 960,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "25/1",
+      "nb_frames": "1241"
+    },
+    "duration_s": 49.64,
+    "audio": false,
+    "continuous": true,
+    "recording": "Local headless Chromium, Playwright, real Streamlit server, preloaded models, no synthetic frames. FFmpeg H.264 transcode. No private test rows on screen.",
+    "sha256": {
+      "NeuroNLP_CSV.png": "a03c4de16b51200738d2ff6de490b11805483f2c92cffe6fc4fe5450bfcc2cbf",
+      "NeuroNLP_Compare.png": "e9e813478e305baf52c0bf44c443ba6ed52d55c983bfd0a61b687d214efaccd2",
+      "NeuroNLP_Demo.mp4": "c29e9a9dfa9853a457e8e55d63d58ffa16d76b243af2833b458bfde7b428914b",
+      "NeuroNLP_Single.png": "9ac86f1f5000b6175ea17b19a808ab16ecb850b7a31c328b47224e60e4cb3eb8"
+    }
+  },
+  "rating_replay": {
+    "verified": "All archived validation and test metrics, slices and paired comparisons matched in replay. Earlier full refit is documented in the existing logs. No new model selection on test.",
+    "selected": "dual_combined",
+    "validation": {
+      "n": 7932,
+      "correct": 7341,
+      "accuracy": 0.9254916792738276,
+      "macro_f1": 0.9254863628455782,
+      "confusion": [
+        [
+          3637,
+          314
+        ],
+        [
+          277,
+          3704
+        ]
+      ]
+    },
+    "updated": {
+      "all": {
+        "n": 9916,
+        "correct": 9180,
+        "accuracy": 0.9257765227914482,
+        "macro_f1": 0.9257704078957063,
+        "confusion": [
+          [
+            4545,
+            394
+          ],
+          [
+            342,
+            4635
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 885,
+        "correct": 862,
+        "accuracy": 0.9740112994350283,
+        "macro_f1": 0.9739212654111805,
+        "confusion": [
+          [
+            405,
+            12
+          ],
+          [
+            11,
+            457
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 9031,
+        "correct": 8318,
+        "accuracy": 0.9210497176392426,
+        "macro_f1": 0.9210483198011044,
+        "confusion": [
+          [
+            4140,
+            382
+          ],
+          [
+            331,
+            4178
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 7424,
+        "correct": 6833,
+        "accuracy": 0.9203933189655172,
+        "macro_f1": 0.9203742128018719,
+        "confusion": [
+          [
+            3474,
+            298
+          ],
+          [
+            293,
+            3359
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1395,
+        "correct": 1286,
+        "accuracy": 0.9218637992831541,
+        "macro_f1": 0.9084485290531643,
+        "confusion": [
+          [
+            910,
+            57
+          ],
+          [
+            52,
+            376
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1224,
+        "correct": 1121,
+        "accuracy": 0.9158496732026143,
+        "macro_f1": 0.8995543877233141,
+        "confusion": [
+          [
+            807,
+            53
+          ],
+          [
+            50,
+            314
+          ]
+        ]
+      },
+      "excluding_five": {
+        "n": 9911,
+        "correct": 9177,
+        "accuracy": 0.9259408737766118,
+        "macro_f1": 0.9259343522725356,
+        "confusion": [
+          [
+            4542,
+            392
+          ],
+          [
+            342,
+            4635
+          ]
+        ]
+      }
+    },
+    "week2": {
+      "all": {
+        "n": 9916,
+        "correct": 9097,
+        "accuracy": 0.9174062121823315,
+        "macro_f1": 0.917395484951236,
+        "confusion": [
+          [
+            4492,
+            447
+          ],
+          [
+            372,
+            4605
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 885,
+        "correct": 819,
+        "accuracy": 0.9254237288135593,
+        "macro_f1": 0.9252127997377775,
+        "confusion": [
+          [
+            386,
+            31
+          ],
+          [
+            35,
+            433
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 9031,
+        "correct": 8278,
+        "accuracy": 0.916620529288008,
+        "macro_f1": 0.916616075818159,
+        "confusion": [
+          [
+            4106,
+            416
+          ],
+          [
+            337,
+            4172
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 7424,
+        "correct": 6765,
+        "accuracy": 0.9112338362068966,
+        "macro_f1": 0.9112216443550776,
+        "confusion": [
+          [
+            3426,
+            346
+          ],
+          [
+            313,
+            3339
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1395,
+        "correct": 1258,
+        "accuracy": 0.9017921146953405,
+        "macro_f1": 0.8849307200026011,
+        "confusion": [
+          [
+            896,
+            71
+          ],
+          [
+            66,
+            362
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1224,
+        "correct": 1102,
+        "accuracy": 0.9003267973856209,
+        "macro_f1": 0.8813044680925477,
+        "confusion": [
+          [
+            796,
+            64
+          ],
+          [
+            58,
+            306
+          ]
+        ]
+      },
+      "excluding_five": {
+        "n": 9911,
+        "correct": 9097,
+        "accuracy": 0.9178690344062154,
+        "macro_f1": 0.9178583565191651,
+        "confusion": [
+          [
+            4492,
+            442
+          ],
+          [
+            372,
+            4605
+          ]
+        ]
+      }
+    },
+    "paired": {
+      "all": {
+        "fixed": 190,
+        "new_errors": 107,
+        "net": 83,
+        "delta_percentage_points": 0.8370310609116579,
+        "paired_bootstrap_95_pp": [
+          0.49415086728519564,
+          1.1698265429608714
+        ],
+        "exact_mcnemar_p": 1.6858536883940255e-06
+      },
+      "rating_present": {
+        "fixed": 51,
+        "new_errors": 8,
+        "net": 43,
+        "delta_percentage_points": 4.858757062146893,
+        "paired_bootstrap_95_pp": [
+          3.1638418079096047,
+          6.553672316384181
+        ],
+        "exact_mcnemar_p": 9.052391166525231e-09
+      },
+      "no_rating": {
+        "fixed": 139,
+        "new_errors": 99,
+        "net": 40,
+        "delta_percentage_points": 0.44291883512346364,
+        "paired_bootstrap_95_pp": [
+          0.11072970878086591,
+          0.7751079614660613
+        ],
+        "exact_mcnemar_p": 0.011315217519235664
+      },
+      "contrast_marker": {
+        "fixed": 152,
+        "new_errors": 84,
+        "net": 68,
+        "delta_percentage_points": 0.915948275862069,
+        "paired_bootstrap_95_pp": [
+          0.5118534482758621,
+          1.3200431034482758
+        ],
+        "exact_mcnemar_p": 1.1339023726368739e-05
+      },
+      "mixed_proxy": {
+        "fixed": 37,
+        "new_errors": 9,
+        "net": 28,
+        "delta_percentage_points": 2.007168458781362,
+        "paired_bootstrap_95_pp": [
+          1.075268817204301,
+          3.010752688172043
+        ],
+        "exact_mcnemar_p": 4.0560361327379724e-05
+      },
+      "mixed_no_rating": {
+        "fixed": 26,
+        "new_errors": 7,
+        "net": 19,
+        "delta_percentage_points": 1.5522875816993464,
+        "paired_bootstrap_95_pp": [
+          0.6535947712418301,
+          2.450980392156863
+        ],
+        "exact_mcnemar_p": 0.0013187271542847157
+      },
+      "excluding_five": {
+        "fixed": 187,
+        "new_errors": 107,
+        "net": 80,
+        "delta_percentage_points": 0.807183937039653,
+        "paired_bootstrap_95_pp": [
+          0.46413076379780044,
+          1.1401473110685096
+        ],
+        "exact_mcnemar_p": 3.5779158012569137e-06
+      }
+    },
+    "previous_errors": [
+      {
+        "number": 1,
+        "expected": 0,
+        "week2": 1,
+        "new": 0,
+        "text_ratings_out_of_ten": [
+          3.0
+        ]
+      },
+      {
+        "number": 2,
+        "expected": 0,
+        "week2": 1,
+        "new": 1,
+        "text_ratings_out_of_ten": []
+      },
+      {
+        "number": 3,
+        "expected": 0,
+        "week2": 1,
+        "new": 0,
+        "text_ratings_out_of_ten": [
+          3.0
+        ]
+      },
+      {
+        "number": 4,
+        "expected": 0,
+        "week2": 1,
+        "new": 1,
+        "text_ratings_out_of_ten": []
+      },
+      {
+        "number": 5,
+        "expected": 0,
+        "week2": 1,
+        "new": 0,
+        "text_ratings_out_of_ten": []
+      }
+    ],
+    "signal_tests": {
+      "passed": 5,
+      "tests": [
+        "test_contrast_and_conclusion",
+        "test_ignore_dates_and_invalid_scores",
+        "test_monotonic_and_missing_rating_features",
+        "test_normalize_numeric_and_written_ratings",
+        "test_preserve_scores_before_cleaning"
+      ]
+    }
+  }
+}

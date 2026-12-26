@@ -1,44 +1,58 @@
-# NeuroNLP — Week 2: better features and evaluation
+# Week 2 · What changed when the model saw word pairs?
 
-Development and evaluation reference prepared with AI assistance; Shivang provided the project direction and original Week 1 test sentences. The five new mistakes need Shivang's own review before milestone submission.
+The comparison uses the Week 1 split. Split the 39,660 training rows again with stratification and seed 7. Fit on 31,728 development examples and select by macro F1 on 7,932 validation examples. Refit all four variants on the full training partition for reporting. The held-out scores are separate from selection.
 
-## Results
+## Archived results
 
-Week 1 accuracy: **87.49%**. Four model variants use the same fixed split (39,660 training reviews; 9,916 held-out reviews). A stratified 7,932-review validation subset of the training partition was used to select the final model by macro F1. Then all variants were refit on the full training partition and the held-out split was scored. No held-out labels were used to choose the winning model.
-
-| Model | Validation macro F1 | Held-out accuracy | Held-out macro F1 |
+| Model | Validation macro F1 | Test accuracy | Test macro F1 |
 |---|---:|---:|---:|
-| Unigram LR | 89.77% | 90.07% | 90.07% |
-| Bigram LR | 91.30% | 91.50% | 91.50% |
-| Bigram NB | 88.50% | 89.42% | 89.42% |
-| NB-weighted bigram LR (selected on validation) | 91.60% | 91.74% | 91.74% |
+| TF-IDF unigram LR | 89.77% | 90.07% | 90.07% |
+| TF-IDF unigram + bigram LR | 91.30% | 91.50% | 91.50% |
+| TF-IDF unigram + bigram Multinomial NB | 88.50% | 89.42% | 89.42% |
+| Binary counts + NB ratios + LR | **91.60%** | **91.74%** | **91.74%** |
 
-The validation-selected model is **NB-weighted bigram LR**, with **91.74%** held-out accuracy, a 4.25 percentage-point improvement. The strongest required TF-IDF/Naive Bayes variation by validation is Bigram LR.
+[Report notebook](NeuroNLP_Week2_Report.ipynb) · [Full recorded metrics](week2_metrics.json) · [Training script](week2_repro.py)
 
-![Model comparison](charts/week2-comparison.svg)
-![Confusion matrix](charts/week2-confusion.svg)
-![Feature weights](charts/week2-weights.svg)
+The best required TF-IDF variant uses bigrams and logistic regression. The additional NB-weighted variant won on validation and gained 421 correct decisions over Week 1. A bigram represents adjacent words such as “not good”. The extra model uses binary presence, learns a smoothed log ratio of positive-to-negative feature frequencies and fits logistic regression on those weighted features. The feature vocabulary, IDF and class ratios are fit within the relevant training data. The classifier is a logistic variant inspired by [Wang and Manning, 2012](https://aclanthology.org/P12-2018/).
 
-## Method
+![Shared-split comparison](charts/week2-comparison.svg)
+![Confusion matrix, negative first](charts/week2-confusion.svg)
+![Fifteen strongest positive and fifteen strongest negative effective weights](charts/week2-weights.svg)
 
-- Use the same 49,576 unique normalized IMDb observations and seed-42 split as Week 1. Vocabulary and class weights are learned only from training text.
-- Compare TF-IDF unigrams, unigram+bigrams, multinomial Naive Bayes, plus a research-inspired binary unigram+bigram representation with smoothed class log ratios and logistic regression. This last method is inspired by NB-SVM but is **not an exact replication**; it uses logistic regression for probability outputs.
-- A bigram captures two consecutive words, such as `not good`. The NB feature weighting provides greater weight to patterns that differ between positive and negative training reviews. The signed effective coefficient reflects both the learned classifier weight and, for the NB-weighted candidate, the training-only log ratio.
-- Precision asks how often predictions of a class are correct. Recall asks how many true reviews of that class are identified. Macro F1 averages the class-level harmonic means without favoring either class.
-- Five actual mistakes are selected deterministically for private review. Raw IMDb review text is not bundled with public artifacts. The model may struggle with sarcasm, mixed sentiment, slang, and text outside its training domain; verify on examples rather than assuming these are the observed errors.
+The archived matrix contains 4,492 true negatives, 447 false positives, 372 false negatives and 4,605 true positives. Positive precision is 91.15% and recall is 92.53%. Precision asks how often a positive prediction was right. Recall asks how many true positives were caught. Macro F1 averages the two class F1 scores. The 30 displayed effective feature weights were checked against the saved pipeline.
 
-## Run
+## Rebuild on CPU
 
-1. Download the 50,000-review CSV from [Kaggle](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews). Do not commit the dataset or raw review excerpts.
-2. Install Python requirements. Run `python week2_repro.py '/path/to/IMDB Dataset.csv'` (CPU). This performs all model comparisons and writes metrics, charts, local model files and private error samples. For a fresh run start in an empty results workspace or remove only your own generated checkpoint files. Interrupted runs can resume from checkpoints in the same configuration.
-3. The saved `sentiment_pipeline.joblib` includes the tokenizer/vectorizer and classifier; `tfidf_pipeline.joblib` keeps the best required TF-IDF model. Only load your own generated model or a verified trusted artifact. This project does not claim calibrated confidence or production medical/political inference.
+Run from `milestones/` in a Python 3.12 environment. Obtain the [IMDb CSV](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews) and preserve its original bytes and row order. Its SHA-256 is `dfc447764f82be365fa9c2beef4e8df89d3919e3da95f5088004797d79695aa2`.
 
-## References
+```bash
+python -m pip install -r requirements-training.txt
+python week2_repro.py "/path/to/IMDB Dataset.csv" --out runs/week2
+```
 
-- Maas et al. (2011), [Learning Word Vectors for Sentiment Analysis](https://aclanthology.org/P11-1015/). Our randomized deduplicated split differs from the official benchmark split.
-- Wang & Manning (2012), [Baselines and Bigrams](https://aclanthology.org/P12-2018/). Paper motivates bigrams and NB feature weighting; our implementation is a logistic variant and our split differs.
-- Zhang & Arefyev (2022), [The Document Vectors Using Cosine Similarity Revisited](https://aclanthology.org/2022.insights-1.17/). Motivates careful alignment and evaluation rather than optimizing against the test set.
+Each run requires a new directory. This prevents loading stale results or overwriting the archived metrics. The script saves the selected pipeline and best TF-IDF pipeline, raw-text reload checks, JSON metrics and three SVG charts. Open the new copy of `NeuroNLP_Week2_Report.ipynb` inside the run folder and execute all cells. The notebook reads those files. Training occurs in Python.
 
-## Preliminary error review (AI-assisted analysis; personal observation pending)
+The fresh audit fit selected the same model and scored 9,094/9,916 (91.71%). Each 200,000-term vocabulary included 8,099 features absent from the other. Every differing feature occurred in exactly five training documents. Ties at the feature cutoff make an exact match uncertain across runs. Forty-one decisions differed. The original trusted pipeline matched all 9,916 archived predictions. Keep fresh outputs separate.
 
-The five randomly sampled mistakes were all negative-to-positive errors. Several mixed critical statements with praise: positive descriptions of individual scenes, sound, performances or atmosphere appeared alongside a negative overall judgment. One positive-sounding review carries a negative dataset label, which also illustrates possible label ambiguity. This tiny sample is not a systematic study of every failure type. Review IDs and raw review text stay local. Shivang will add his own interpretation after reviewing the examples.
+## Five errors for personal review
+
+The same five archived errors can be recovered privately, even if the fresh model makes different mistakes.
+
+```bash
+python review_errors.py "/path/to/IMDB Dataset.csv"
+```
+
+Read `private/week2-errors.txt` locally. The helper checks the CSV and recorded confusion matrix before sampling five errors with seed 42 and refuses to replace an existing review file. The refit’s own five examples are in its separate private folder. Never commit either file.
+
+The initial AI-assisted review found five negative labels predicted positive. Praise for particular scenes or performances can outweigh the overall verdict in a word-based model. Two examples contained a 3/10 score. Another strongly praised a performance, which makes the dataset label worth questioning. This small sample cannot establish how common these patterns are. Personal interpretation remains with the student.
+
+## Optional training-only checks
+
+```bash
+python extensions.py "/path/to/IMDB Dataset.csv" grid --out runs/grid.json
+python extensions.py "/path/to/IMDB Dataset.csv" stopword --out runs/stopword.json
+```
+
+[GridSearchCV](verification/grid.json) tested four combinations of logistic C (1 or 10) and TF-IDF min_df (2 or 5) in three shuffled, stratified training folds. C=10 and min_df=2 won with 90.72% mean CV macro F1. Validation macro F1 was 91.43% for this fresh TF-IDF fit. This confirmed the existing settings. [Stopword removal](verification/stopword.json) reduced count-model validation accuracy from 87.14% to 86.60%. Neither check selected or replaced the milestone model.
+
+[Dataset paper](https://aclanthology.org/P11-1015/) · [Application and capstone](APP_README.md)
