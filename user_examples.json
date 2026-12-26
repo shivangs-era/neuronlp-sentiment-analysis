@@ -1,0 +1,37 @@
+[
+  {
+    "sentence": "The performances were brilliant, and the ending was unforgettable.",
+    "expected": "positive",
+    "prediction": "positive",
+    "p_positive": 0.928269,
+    "match": true
+  },
+  {
+    "sentence": "The plot was boring, and the acting felt lifeless.",
+    "expected": "negative",
+    "prediction": "negative",
+    "p_positive": 0.025239,
+    "match": true
+  },
+  {
+    "sentence": "I wasn't expecting much, but this movie surprised me in the best way.",
+    "expected": "positive",
+    "prediction": "positive",
+    "p_positive": 0.89226,
+    "match": true
+  },
+  {
+    "sentence": "The visuals were impressive, but the story was painfully dull.",
+    "expected": "negative",
+    "prediction": "negative",
+    "p_positive": 0.161809,
+    "match": true
+  },
+  {
+    "sentence": "This movie was not good at all.",
+    "expected": "negative",
+    "prediction": "negative",
+    "p_positive": 0.464879,
+    "match": true
+  }
+]

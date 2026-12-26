@@ -1,0 +1,52 @@
+{
+  "accuracy": 0.8749495764421138,
+  "source_rows": 50000,
+  "unique_rows": 49576,
+  "train_rows": 39660,
+  "test_rows": 9916,
+  "duplicates_raw": 418,
+  "duplicates_clean_removed": 424,
+  "class_counts": {
+    "positive": 25000,
+    "negative": 25000
+  },
+  "sklearn": "1.8.0",
+  "pandas": "2.2.3",
+  "classification_report": {
+    "negative": {
+      "precision": 0.8776802123749234,
+      "recall": 0.8702166430451509,
+      "f1-score": 0.8739324928832859,
+      "support": 4939.0
+    },
+    "positive": {
+      "precision": 0.8722853157999602,
+      "recall": 0.8796463733172594,
+      "f1-score": 0.8759503801520608,
+      "support": 4977.0
+    },
+    "accuracy": 0.8749495764421138,
+    "macro avg": {
+      "precision": 0.8749827640874418,
+      "recall": 0.8749315081812051,
+      "f1-score": 0.8749414365176733,
+      "support": 9916.0
+    },
+    "weighted avg": {
+      "precision": 0.8749724269520118,
+      "recall": 0.8749495764421138,
+      "f1-score": 0.8749453029817824,
+      "support": 9916.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4298,
+      641
+    ],
+    [
+      599,
+      4378
+    ]
+  ]
+}

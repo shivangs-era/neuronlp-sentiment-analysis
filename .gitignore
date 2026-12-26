@@ -1,0 +1,6 @@
+IMDB Dataset.csv
+*.zip
+*.joblib
+.ipynb_checkpoints/
+__pycache__/
+.env
