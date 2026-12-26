@@ -1,0 +1,1285 @@
+{
+  "selected": "dual_combined",
+  "validation": {
+    "week2": {
+      "all": {
+        "n": 7932,
+        "correct": 7271,
+        "accuracy": 0.9166666666666666,
+        "macro_f1": 0.9166610702605698,
+        "confusion": [
+          [
+            3603,
+            348
+          ],
+          [
+            313,
+            3668
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 792,
+        "correct": 731,
+        "accuracy": 0.922979797979798,
+        "macro_f1": 0.9222057798181388,
+        "confusion": [
+          [
+            326,
+            24
+          ],
+          [
+            37,
+            405
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 7140,
+        "correct": 6540,
+        "accuracy": 0.9159663865546218,
+        "macro_f1": 0.9159660634714364,
+        "confusion": [
+          [
+            3277,
+            324
+          ],
+          [
+            276,
+            3263
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 6015,
+        "correct": 5480,
+        "accuracy": 0.9110556940980881,
+        "macro_f1": 0.9110018133861912,
+        "confusion": [
+          [
+            2814,
+            282
+          ],
+          [
+            253,
+            2666
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1160,
+        "correct": 1050,
+        "accuracy": 0.9051724137931034,
+        "macro_f1": 0.8861653421641431,
+        "confusion": [
+          [
+            762,
+            38
+          ],
+          [
+            72,
+            288
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1004,
+        "correct": 911,
+        "accuracy": 0.9073705179282868,
+        "macro_f1": 0.8864439863545981,
+        "confusion": [
+          [
+            671,
+            32
+          ],
+          [
+            61,
+            240
+          ]
+        ]
+      }
+    },
+    "recalibrated": {
+      "all": {
+        "n": 7932,
+        "correct": 7270,
+        "accuracy": 0.9165405950579929,
+        "macro_f1": 0.9165348163890705,
+        "confusion": [
+          [
+            3602,
+            349
+          ],
+          [
+            313,
+            3668
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 792,
+        "correct": 731,
+        "accuracy": 0.922979797979798,
+        "macro_f1": 0.9222057798181388,
+        "confusion": [
+          [
+            326,
+            24
+          ],
+          [
+            37,
+            405
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 7140,
+        "correct": 6539,
+        "accuracy": 0.9158263305322129,
+        "macro_f1": 0.9158260514912377,
+        "confusion": [
+          [
+            3276,
+            325
+          ],
+          [
+            276,
+            3263
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 6015,
+        "correct": 5479,
+        "accuracy": 0.9108894430590191,
+        "macro_f1": 0.9108361890842283,
+        "confusion": [
+          [
+            2813,
+            283
+          ],
+          [
+            253,
+            2666
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1160,
+        "correct": 1050,
+        "accuracy": 0.9051724137931034,
+        "macro_f1": 0.8861653421641431,
+        "confusion": [
+          [
+            762,
+            38
+          ],
+          [
+            72,
+            288
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1004,
+        "correct": 911,
+        "accuracy": 0.9073705179282868,
+        "macro_f1": 0.8864439863545981,
+        "confusion": [
+          [
+            671,
+            32
+          ],
+          [
+            61,
+            240
+          ]
+        ]
+      }
+    },
+    "ratings": {
+      "all": {
+        "n": 7932,
+        "correct": 7310,
+        "accuracy": 0.921583459404942,
+        "macro_f1": 0.9215769977606616,
+        "confusion": [
+          [
+            3619,
+            332
+          ],
+          [
+            290,
+            3691
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 792,
+        "correct": 770,
+        "accuracy": 0.9722222222222222,
+        "macro_f1": 0.9718907896519904,
+        "confusion": [
+          [
+            342,
+            8
+          ],
+          [
+            14,
+            428
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 7140,
+        "correct": 6540,
+        "accuracy": 0.9159663865546218,
+        "macro_f1": 0.9159660634714364,
+        "confusion": [
+          [
+            3277,
+            324
+          ],
+          [
+            276,
+            3263
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 6015,
+        "correct": 5515,
+        "accuracy": 0.9168744804655029,
+        "macro_f1": 0.916827471497611,
+        "confusion": [
+          [
+            2829,
+            267
+          ],
+          [
+            233,
+            2686
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1160,
+        "correct": 1060,
+        "accuracy": 0.9137931034482759,
+        "macro_f1": 0.8963382376070576,
+        "confusion": [
+          [
+            768,
+            32
+          ],
+          [
+            68,
+            292
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1004,
+        "correct": 911,
+        "accuracy": 0.9073705179282868,
+        "macro_f1": 0.8864439863545981,
+        "confusion": [
+          [
+            671,
+            32
+          ],
+          [
+            61,
+            240
+          ]
+        ]
+      }
+    },
+    "context": {
+      "all": {
+        "n": 7932,
+        "correct": 7278,
+        "accuracy": 0.9175491679273827,
+        "macro_f1": 0.917542746086564,
+        "confusion": [
+          [
+            3604,
+            347
+          ],
+          [
+            307,
+            3674
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 792,
+        "correct": 734,
+        "accuracy": 0.9267676767676768,
+        "macro_f1": 0.9259345251915487,
+        "confusion": [
+          [
+            325,
+            25
+          ],
+          [
+            33,
+            409
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 7140,
+        "correct": 6544,
+        "accuracy": 0.9165266106442577,
+        "macro_f1": 0.9165262897149602,
+        "confusion": [
+          [
+            3279,
+            322
+          ],
+          [
+            274,
+            3265
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 6015,
+        "correct": 5483,
+        "accuracy": 0.9115544472152951,
+        "macro_f1": 0.9115058197455201,
+        "confusion": [
+          [
+            2812,
+            284
+          ],
+          [
+            248,
+            2671
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1160,
+        "correct": 1049,
+        "accuracy": 0.9043103448275862,
+        "macro_f1": 0.8859900387382402,
+        "confusion": [
+          [
+            757,
+            43
+          ],
+          [
+            68,
+            292
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1004,
+        "correct": 910,
+        "accuracy": 0.9063745019920318,
+        "macro_f1": 0.8860523519752729,
+        "confusion": [
+          [
+            667,
+            36
+          ],
+          [
+            58,
+            243
+          ]
+        ]
+      }
+    },
+    "combined": {
+      "all": {
+        "n": 7932,
+        "correct": 7313,
+        "accuracy": 0.9219616742309632,
+        "macro_f1": 0.9219554211503469,
+        "confusion": [
+          [
+            3621,
+            330
+          ],
+          [
+            289,
+            3692
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 792,
+        "correct": 769,
+        "accuracy": 0.9709595959595959,
+        "macro_f1": 0.9706048943431849,
+        "confusion": [
+          [
+            341,
+            9
+          ],
+          [
+            14,
+            428
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 7140,
+        "correct": 6544,
+        "accuracy": 0.9165266106442577,
+        "macro_f1": 0.9165261914708043,
+        "confusion": [
+          [
+            3280,
+            321
+          ],
+          [
+            275,
+            3264
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 6015,
+        "correct": 5516,
+        "accuracy": 0.9170407315045719,
+        "macro_f1": 0.9169944707781328,
+        "confusion": [
+          [
+            2829,
+            267
+          ],
+          [
+            232,
+            2687
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1160,
+        "correct": 1060,
+        "accuracy": 0.9137931034482759,
+        "macro_f1": 0.8970331340273536,
+        "confusion": [
+          [
+            764,
+            36
+          ],
+          [
+            64,
+            296
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1004,
+        "correct": 912,
+        "accuracy": 0.9083665338645418,
+        "macro_f1": 0.8887041347965857,
+        "confusion": [
+          [
+            667,
+            36
+          ],
+          [
+            56,
+            245
+          ]
+        ]
+      }
+    },
+    "dual": {
+      "all": {
+        "n": 7932,
+        "correct": 7295,
+        "accuracy": 0.9196923852748361,
+        "macro_f1": 0.91968763546009,
+        "confusion": [
+          [
+            3617,
+            334
+          ],
+          [
+            303,
+            3678
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 792,
+        "correct": 731,
+        "accuracy": 0.922979797979798,
+        "macro_f1": 0.9221245214587951,
+        "confusion": [
+          [
+            324,
+            26
+          ],
+          [
+            35,
+            407
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 7140,
+        "correct": 6564,
+        "accuracy": 0.9193277310924369,
+        "macro_f1": 0.9193269651831546,
+        "confusion": [
+          [
+            3293,
+            308
+          ],
+          [
+            268,
+            3271
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 6015,
+        "correct": 5493,
+        "accuracy": 0.9132169576059851,
+        "macro_f1": 0.9131622319112114,
+        "confusion": [
+          [
+            2822,
+            274
+          ],
+          [
+            248,
+            2671
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1160,
+        "correct": 1051,
+        "accuracy": 0.9060344827586206,
+        "macro_f1": 0.8872954198833912,
+        "confusion": [
+          [
+            762,
+            38
+          ],
+          [
+            71,
+            289
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1004,
+        "correct": 913,
+        "accuracy": 0.9093625498007968,
+        "macro_f1": 0.8888860511641765,
+        "confusion": [
+          [
+            672,
+            31
+          ],
+          [
+            60,
+            241
+          ]
+        ]
+      }
+    },
+    "dual_ratings": {
+      "all": {
+        "n": 7932,
+        "correct": 7335,
+        "accuracy": 0.9247352496217852,
+        "macro_f1": 0.9247305013593847,
+        "confusion": [
+          [
+            3636,
+            315
+          ],
+          [
+            282,
+            3699
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 792,
+        "correct": 773,
+        "accuracy": 0.976010101010101,
+        "macro_f1": 0.9757170866313267,
+        "confusion": [
+          [
+            343,
+            7
+          ],
+          [
+            12,
+            430
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 7140,
+        "correct": 6562,
+        "accuracy": 0.919047619047619,
+        "macro_f1": 0.9190467043857097,
+        "confusion": [
+          [
+            3293,
+            308
+          ],
+          [
+            270,
+            3269
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 6015,
+        "correct": 5529,
+        "accuracy": 0.9192019950124688,
+        "macro_f1": 0.9191510435035417,
+        "confusion": [
+          [
+            2840,
+            256
+          ],
+          [
+            230,
+            2689
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1160,
+        "correct": 1063,
+        "accuracy": 0.9163793103448276,
+        "macro_f1": 0.8995334717292797,
+        "confusion": [
+          [
+            769,
+            31
+          ],
+          [
+            66,
+            294
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1004,
+        "correct": 913,
+        "accuracy": 0.9093625498007968,
+        "macro_f1": 0.8888860511641765,
+        "confusion": [
+          [
+            672,
+            31
+          ],
+          [
+            60,
+            241
+          ]
+        ]
+      }
+    },
+    "dual_context": {
+      "all": {
+        "n": 7932,
+        "correct": 7298,
+        "accuracy": 0.9200706001008573,
+        "macro_f1": 0.9200640137946294,
+        "confusion": [
+          [
+            3613,
+            338
+          ],
+          [
+            296,
+            3685
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 792,
+        "correct": 731,
+        "accuracy": 0.922979797979798,
+        "macro_f1": 0.9220823206282185,
+        "confusion": [
+          [
+            323,
+            27
+          ],
+          [
+            34,
+            408
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 7140,
+        "correct": 6567,
+        "accuracy": 0.9197478991596638,
+        "macro_f1": 0.9197476331189338,
+        "confusion": [
+          [
+            3290,
+            311
+          ],
+          [
+            262,
+            3277
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 6015,
+        "correct": 5498,
+        "accuracy": 0.91404821280133,
+        "macro_f1": 0.9140016246953696,
+        "confusion": [
+          [
+            2819,
+            277
+          ],
+          [
+            240,
+            2679
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1160,
+        "correct": 1059,
+        "accuracy": 0.9129310344827586,
+        "macro_f1": 0.895916896980293,
+        "confusion": [
+          [
+            764,
+            36
+          ],
+          [
+            65,
+            295
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1004,
+        "correct": 921,
+        "accuracy": 0.9173306772908366,
+        "macro_f1": 0.8990755576871139,
+        "confusion": [
+          [
+            674,
+            29
+          ],
+          [
+            54,
+            247
+          ]
+        ]
+      }
+    },
+    "dual_combined": {
+      "all": {
+        "n": 7932,
+        "correct": 7341,
+        "accuracy": 0.9254916792738276,
+        "macro_f1": 0.9254863628455782,
+        "confusion": [
+          [
+            3637,
+            314
+          ],
+          [
+            277,
+            3704
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 792,
+        "correct": 772,
+        "accuracy": 0.9747474747474747,
+        "macro_f1": 0.9744461724109004,
+        "confusion": [
+          [
+            343,
+            7
+          ],
+          [
+            13,
+            429
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 7140,
+        "correct": 6569,
+        "accuracy": 0.9200280112044817,
+        "macro_f1": 0.9200274448977162,
+        "confusion": [
+          [
+            3294,
+            307
+          ],
+          [
+            264,
+            3275
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 6015,
+        "correct": 5536,
+        "accuracy": 0.9203657522859517,
+        "macro_f1": 0.9203188071852499,
+        "confusion": [
+          [
+            2841,
+            255
+          ],
+          [
+            224,
+            2695
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1160,
+        "correct": 1071,
+        "accuracy": 0.9232758620689655,
+        "macro_f1": 0.9081297680374529,
+        "confusion": [
+          [
+            771,
+            29
+          ],
+          [
+            60,
+            300
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1004,
+        "correct": 921,
+        "accuracy": 0.9173306772908366,
+        "macro_f1": 0.8990755576871139,
+        "confusion": [
+          [
+            674,
+            29
+          ],
+          [
+            54,
+            247
+          ]
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "reference": "saved_week2",
+    "week2": {
+      "all": {
+        "n": 9916,
+        "correct": 9097,
+        "accuracy": 0.9174062121823315,
+        "macro_f1": 0.917395484951236,
+        "confusion": [
+          [
+            4492,
+            447
+          ],
+          [
+            372,
+            4605
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 885,
+        "correct": 819,
+        "accuracy": 0.9254237288135593,
+        "macro_f1": 0.9252127997377775,
+        "confusion": [
+          [
+            386,
+            31
+          ],
+          [
+            35,
+            433
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 9031,
+        "correct": 8278,
+        "accuracy": 0.916620529288008,
+        "macro_f1": 0.916616075818159,
+        "confusion": [
+          [
+            4106,
+            416
+          ],
+          [
+            337,
+            4172
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 7424,
+        "correct": 6765,
+        "accuracy": 0.9112338362068966,
+        "macro_f1": 0.9112216443550776,
+        "confusion": [
+          [
+            3426,
+            346
+          ],
+          [
+            313,
+            3339
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1395,
+        "correct": 1258,
+        "accuracy": 0.9017921146953405,
+        "macro_f1": 0.8849307200026011,
+        "confusion": [
+          [
+            896,
+            71
+          ],
+          [
+            66,
+            362
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1224,
+        "correct": 1102,
+        "accuracy": 0.9003267973856209,
+        "macro_f1": 0.8813044680925477,
+        "confusion": [
+          [
+            796,
+            64
+          ],
+          [
+            58,
+            306
+          ]
+        ]
+      },
+      "excluding_five": {
+        "n": 9911,
+        "correct": 9097,
+        "accuracy": 0.9178690344062154,
+        "macro_f1": 0.9178583565191651,
+        "confusion": [
+          [
+            4492,
+            442
+          ],
+          [
+            372,
+            4605
+          ]
+        ]
+      }
+    },
+    "updated": {
+      "all": {
+        "n": 9916,
+        "correct": 9180,
+        "accuracy": 0.9257765227914482,
+        "macro_f1": 0.9257704078957063,
+        "confusion": [
+          [
+            4545,
+            394
+          ],
+          [
+            342,
+            4635
+          ]
+        ]
+      },
+      "rating_present": {
+        "n": 885,
+        "correct": 862,
+        "accuracy": 0.9740112994350283,
+        "macro_f1": 0.9739212654111805,
+        "confusion": [
+          [
+            405,
+            12
+          ],
+          [
+            11,
+            457
+          ]
+        ]
+      },
+      "no_rating": {
+        "n": 9031,
+        "correct": 8318,
+        "accuracy": 0.9210497176392426,
+        "macro_f1": 0.9210483198011044,
+        "confusion": [
+          [
+            4140,
+            382
+          ],
+          [
+            331,
+            4178
+          ]
+        ]
+      },
+      "contrast_marker": {
+        "n": 7424,
+        "correct": 6833,
+        "accuracy": 0.9203933189655172,
+        "macro_f1": 0.9203742128018719,
+        "confusion": [
+          [
+            3474,
+            298
+          ],
+          [
+            293,
+            3359
+          ]
+        ]
+      },
+      "mixed_proxy": {
+        "n": 1395,
+        "correct": 1286,
+        "accuracy": 0.9218637992831541,
+        "macro_f1": 0.9084485290531643,
+        "confusion": [
+          [
+            910,
+            57
+          ],
+          [
+            52,
+            376
+          ]
+        ]
+      },
+      "mixed_no_rating": {
+        "n": 1224,
+        "correct": 1121,
+        "accuracy": 0.9158496732026143,
+        "macro_f1": 0.8995543877233141,
+        "confusion": [
+          [
+            807,
+            53
+          ],
+          [
+            50,
+            314
+          ]
+        ]
+      },
+      "excluding_five": {
+        "n": 9911,
+        "correct": 9177,
+        "accuracy": 0.9259408737766118,
+        "macro_f1": 0.9259343522725356,
+        "confusion": [
+          [
+            4542,
+            392
+          ],
+          [
+            342,
+            4635
+          ]
+        ]
+      }
+    },
+    "paired": {
+      "all": {
+        "fixed": 190,
+        "new_errors": 107,
+        "net": 83,
+        "delta_percentage_points": 0.8370310609116579,
+        "paired_bootstrap_95_pp": [
+          0.49415086728519564,
+          1.1698265429608714
+        ],
+        "exact_mcnemar_p": 1.6858536883940255e-06
+      },
+      "rating_present": {
+        "fixed": 51,
+        "new_errors": 8,
+        "net": 43,
+        "delta_percentage_points": 4.858757062146893,
+        "paired_bootstrap_95_pp": [
+          3.1638418079096047,
+          6.553672316384181
+        ],
+        "exact_mcnemar_p": 9.052391166525231e-09
+      },
+      "no_rating": {
+        "fixed": 139,
+        "new_errors": 99,
+        "net": 40,
+        "delta_percentage_points": 0.44291883512346364,
+        "paired_bootstrap_95_pp": [
+          0.11072970878086591,
+          0.7751079614660613
+        ],
+        "exact_mcnemar_p": 0.011315217519235664
+      },
+      "contrast_marker": {
+        "fixed": 152,
+        "new_errors": 84,
+        "net": 68,
+        "delta_percentage_points": 0.915948275862069,
+        "paired_bootstrap_95_pp": [
+          0.5118534482758621,
+          1.3200431034482758
+        ],
+        "exact_mcnemar_p": 1.1339023726368739e-05
+      },
+      "mixed_proxy": {
+        "fixed": 37,
+        "new_errors": 9,
+        "net": 28,
+        "delta_percentage_points": 2.007168458781362,
+        "paired_bootstrap_95_pp": [
+          1.075268817204301,
+          3.010752688172043
+        ],
+        "exact_mcnemar_p": 4.0560361327379724e-05
+      },
+      "mixed_no_rating": {
+        "fixed": 26,
+        "new_errors": 7,
+        "net": 19,
+        "delta_percentage_points": 1.5522875816993464,
+        "paired_bootstrap_95_pp": [
+          0.6535947712418301,
+          2.450980392156863
+        ],
+        "exact_mcnemar_p": 0.0013187271542847157
+      },
+      "excluding_five": {
+        "fixed": 187,
+        "new_errors": 107,
+        "net": 80,
+        "delta_percentage_points": 0.807183937039653,
+        "paired_bootstrap_95_pp": [
+          0.46413076379780044,
+          1.1401473110685096
+        ],
+        "exact_mcnemar_p": 3.5779158012569137e-06
+      }
+    },
+    "five_previous_errors": [
+      {
+        "number": 1,
+        "expected": 0,
+        "week2": 1,
+        "new": 0,
+        "text_ratings_out_of_ten": [
+          3.0
+        ]
+      },
+      {
+        "number": 2,
+        "expected": 0,
+        "week2": 1,
+        "new": 1,
+        "text_ratings_out_of_ten": []
+      },
+      {
+        "number": 3,
+        "expected": 0,
+        "week2": 1,
+        "new": 0,
+        "text_ratings_out_of_ten": [
+          3.0
+        ]
+      },
+      {
+        "number": 4,
+        "expected": 0,
+        "week2": 1,
+        "new": 1,
+        "text_ratings_out_of_ten": []
+      },
+      {
+        "number": 5,
+        "expected": 0,
+        "week2": 1,
+        "new": 0,
+        "text_ratings_out_of_ten": []
+      }
+    ],
+    "local_refit": {
+      "n": 9916,
+      "correct": 9094,
+      "accuracy": 0.9171036708350141,
+      "macro_f1": 0.9170955732253924,
+      "confusion": [
+        [
+          4498,
+          441
+        ],
+        [
+          381,
+          4596
+        ]
+      ]
+    },
+    "refit_disagreements_with_reference": 41
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "csv_sha256": "dfc447764f82be365fa9c2beef4e8df89d3919e3da95f5088004797d79695aa2",
+  "model_weights": {
+    "Whole review": 0.26940906368053746,
+    "Normalized word score": 0.6730679185966267,
+    "Explicit rating": -0.3800718044383196,
+    "Rating (scaled)": 3.6176301501459145,
+    "Several ratings": -0.9979453134651985,
+    "Ratings disagree": -0.9452151413308069,
+    "Opening words": 0.16945173998241475,
+    "Closing words": 0.22137637314696346,
+    "Last sentences": -0.007312461466542944,
+    "Before contrast": -0.1088743979739187,
+    "After contrast": 0.08775891736900113,
+    "Explicit conclusion": -0.05827050443218596,
+    "Opening words (normalized)": -0.062466818713501585,
+    "Closing words (normalized)": -0.13488058550405724,
+    "Last sentences (normalized)": 0.1708729273894479,
+    "Before contrast (normalized)": -0.03891210728762175,
+    "After contrast (normalized)": 0.009551307921175091,
+    "Explicit conclusion (normalized)": 0.1802426832806653
+  },
+  "intercept": -0.07380633951486279
+}

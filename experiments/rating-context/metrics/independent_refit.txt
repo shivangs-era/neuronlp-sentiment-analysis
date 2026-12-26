@@ -1,0 +1,24 @@
+Development / validation / test: 31728 7932 9916
+Completed dev.0
+Completed dev.1
+Completed dev.2
+Completed dev.3
+Selected on validation: dual_combined {'n': 7932, 'correct': 7341, 'accuracy': 0.9254916792738276, 'macro_f1': 0.9254863628455782, 'confusion': [[3637, 314], [277, 3704]]}
+Completed full.0
+Completed full.1
+Completed full.2
+Completed full.3
+Saved Week 2: {'n': 9916, 'correct': 9097, 'accuracy': 0.9174062121823315, 'macro_f1': 0.917395484951236, 'confusion': [[4492, 447], [372, 4605]]}
+Updated: {'n': 9916, 'correct': 9180, 'accuracy': 0.9257765227914482, 'macro_f1': 0.9257704078957063, 'confusion': [[4545, 394], [342, 4635]]}
+Fixed / new / net: 190 107 83
+Selected: dual_combined
+               all  n=9916  91.741% -> 92.578%
+    rating_present  n= 885  92.542% -> 97.401%
+         no_rating  n=9031  91.662% -> 92.105%
+   contrast_marker  n=7424  91.123% -> 92.039%
+       mixed_proxy  n=1395  90.179% -> 92.186%
+   mixed_no_rating  n=1224  90.033% -> 91.585%
+    excluding_five  n=9911  91.787% -> 92.594%
+Original five, new labels: [0, 1, 0, 1, 0]
+Saved the new model and metrics to independent_refit
+MATCH: all recorded validation and test metrics, all slices and paired checks.
