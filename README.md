@@ -4,7 +4,7 @@ Shivang Singh · SkillMe Machine Learning
 
 How does a classifier handle a review that praises the acting and gives the film 3/10? NeuroNLP starts with word counts, tests word pairs, and puts the selected classifier next to DistilBERT in a Streamlit app. A separate experiment studies ratings and mixed opinions.
 
-[Watch the 49.64-second recorded demo](milestones/evidence/NeuroNLP_Demo.mp4) · [Run the app](milestones/APP_README.md) · [Check the numbers](milestones/verification/audit.json)
+[Open the live NeuroNLP app](https://neuronlp-shivang.streamlit.app/) · [Watch the 49.64-second recorded demo](milestones/evidence/NeuroNLP_Demo.mp4) · [Run the app](milestones/APP_README.md) · [Check the numbers](milestones/verification/audit.json)
 
 ![Single-review prediction with the strongest positive and negative contributions](milestones/evidence/NeuroNLP_Single.png)
 
@@ -52,7 +52,7 @@ The audit used a local CSV and separate fresh IPython kernels. Week 1 retraining
 - [Weeks 3 and 4](milestones/APP_README.md) cover local setup, clickable examples, a batch download, screenshots, transformer comparison, timing and tests.
 - [Rating and context](experiments/rating-context/README.md) documents the separate experiment, validation and transfer protocols, limitations and replay options.
 
-The code, demonstrations, testing, documentation and automated recording were AI-assisted. Personal reflections belong to the student. No raw dataset, trained weights, private error files or account details are included.
+The code, demonstrations, testing, documentation and automated recording were AI-assisted. Personal reflections belong to the student. The archived Week 2 trained pipeline is included for the public Streamlit app; no raw dataset, private error files or account details are included. The rating-context experiment remains separate.
 
 ## Sources
 
