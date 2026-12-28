@@ -31,6 +31,8 @@ Open [the local app](http://127.0.0.1:8513/). DistilBERT uses the [pinned SST-2 
 
 ## Week 3 · Review and batch analysis
 
+[Week 3 report](README_week3.md) · [Week 3 demo excerpt](evidence/NeuroNLP_Week3_Demo.mp4)
+
 Type a review or click an example. The result shows the chosen label and its uncalibrated score. The eight largest signed feature contributions show which recognized terms push the positive logit up or down. The plot omits other features and the intercept. The mixed example is negative because “dull” and “painfully” outweigh several positive cues.
 
 ![Single review and feature chart](evidence/NeuroNLP_Single.png)
@@ -45,6 +47,8 @@ Use [example_reviews.csv](example_reviews.csv) to try a batch. Select the review
 - The real CSV test sampled 20 held-out IMDb rows with seed 42 and selected the second column. All 20 labels and scores matched direct model calls, in order. Nine were predicted positive and eleven negative. These are counts for this specific file. No review text was recorded.
 
 ## Week 4 · Classical model and transformer
+
+[Week 4 report](README_week4.md) · [Executed comparison notebook](NeuroNLP_Week4_Comparison.ipynb)
 
 ![Live comparison on the negation example](evidence/NeuroNLP_Compare.png)
 

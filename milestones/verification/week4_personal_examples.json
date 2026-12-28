@@ -1,0 +1,41 @@
+{
+  "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+  "revision": "714eb0fa89d2f80546fda750413ed43d93601a13",
+  "examples": [
+    {
+      "review": "An absolute masterpiece from start to finish; the brilliant acting and gripping story kept me completely hooked.",
+      "expected": "positive",
+      "label": "positive",
+      "score": 0.9998630285263062,
+      "match": true
+    },
+    {
+      "review": "Painfully slow, wildly predictable, and filled with flat characters—I honestly struggled just to make it to the credits.",
+      "expected": "negative",
+      "label": "negative",
+      "score": 0.9996978044509888,
+      "match": true
+    },
+    {
+      "review": "The stunning cinematography looks incredible on the big screen, though it sadly cannot save such a hollow, confusing plot.",
+      "expected": "negative",
+      "label": "positive",
+      "score": 0.9976983666419983,
+      "match": false
+    },
+    {
+      "review": "I went in expecting a total disaster, yet this clever, charming surprise easily won me over with genuine heart.",
+      "expected": "positive",
+      "label": "positive",
+      "score": 0.9998617172241211,
+      "match": true
+    },
+    {
+      "review": "There is no spark, no tension, and frankly no good reason to waste two hours watching this dull mess.",
+      "expected": "negative",
+      "label": "negative",
+      "score": 0.9963558912277222,
+      "match": true
+    }
+  ]
+}

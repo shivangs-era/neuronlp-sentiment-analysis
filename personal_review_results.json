@@ -1,0 +1,43 @@
+{
+  "run_type": "Fresh refit of documented Week 1 pipeline; separate from archived result.",
+  "test_accuracy": 0.8748487293263413,
+  "test_correct": 8675,
+  "test_n": 9916,
+  "examples": [
+    {
+      "review": "An absolute masterpiece from start to finish; the brilliant acting and gripping story kept me completely hooked.",
+      "expected": "positive",
+      "prediction": "positive",
+      "p_positive": 0.953,
+      "match": true
+    },
+    {
+      "review": "Painfully slow, wildly predictable, and filled with flat characters—I honestly struggled just to make it to the credits.",
+      "expected": "negative",
+      "prediction": "negative",
+      "p_positive": 0.053,
+      "match": true
+    },
+    {
+      "review": "The stunning cinematography looks incredible on the big screen, though it sadly cannot save such a hollow, confusing plot.",
+      "expected": "negative",
+      "prediction": "negative",
+      "p_positive": 0.036,
+      "match": true
+    },
+    {
+      "review": "I went in expecting a total disaster, yet this clever, charming surprise easily won me over with genuine heart.",
+      "expected": "positive",
+      "prediction": "positive",
+      "p_positive": 0.755,
+      "match": true
+    },
+    {
+      "review": "There is no spark, no tension, and frankly no good reason to waste two hours watching this dull mess.",
+      "expected": "negative",
+      "prediction": "negative",
+      "p_positive": 0.002,
+      "match": true
+    }
+  ]
+}

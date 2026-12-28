@@ -6,6 +6,17 @@ How does a classifier handle a review that praises the acting and gives the film
 
 [Open the live NeuroNLP app](https://neuronlp-shivang.streamlit.app/) · [Watch the 49.64-second recorded demo](milestones/evidence/NeuroNLP_Demo.mp4) · [Run the app](milestones/APP_README.md) · [Check the numbers](milestones/verification/audit.json)
 
+## Four-week submission index
+
+| Week | Milestone | Deliverables and evidence |
+|---|---|---|
+| 1 | First sentiment classifier | [Week 1 report](milestones/README_week1.md) · [Notebook](NeuroNLP_Week1_Evaluated.ipynb) · [Charts and metrics](metrics.json) |
+| 2 | Better features and honest evaluation | [Week 2 report](milestones/README_week2.md) · [Notebook](milestones/NeuroNLP_Week2_Report.ipynb) · [Saved model](milestones/sentiment_pipeline.joblib) |
+| 3 | Sentiment Analyzer web app | [Week 3 report](milestones/README_week3.md) · [Live app](https://neuronlp-shivang.streamlit.app/) · [Week 3 demo](milestones/evidence/NeuroNLP_Week3_Demo.mp4) |
+| 4 | Compare with a pretrained transformer | [Week 4 report](milestones/README_week4.md) · [Comparison notebook](milestones/NeuroNLP_Week4_Comparison.ipynb) · [Capstone demo](milestones/evidence/NeuroNLP_Demo.mp4) |
+
+[Rubric checklist](milestones/SKILLME_CHECKLIST.md) · [Full recorded test evidence](milestones/verification/audit.json)
+
 ![Single-review prediction with the strongest positive and negative contributions](milestones/evidence/NeuroNLP_Single.png)
 
 ## Recorded results
@@ -36,6 +47,10 @@ The [five demonstrations](user_examples.json) were prepared with AI assistance a
 ![Review lengths](review-lengths.png)
 ![Week 1 confusion matrix](confusion-matrix.png)
 
+### Student-provided review exercise
+
+Shivang provided five new reviews with intended sentiments. A fresh refit of the original Week 1 pipeline classified all five correctly; its independent test accuracy was 87.48% (8,675/9,916). The weakest of the five scores was 75.5% for the review that first expected a disaster but ultimately enjoyed the film. See [the exact five reviews](personal_reviews.csv) and [actual predictions](personal_review_results.json). These examples are not a new test-set accuracy estimate.
+
 ## Reproduce
 
 Use Python 3.12 in a virtual environment. From the repository root, run the following command.
@@ -44,7 +59,7 @@ Use Python 3.12 in a virtual environment. From the repository root, run the foll
 python -m pip install -r requirements.txt
 ```
 
-Open the [Week 1 notebook](NeuroNLP_Week1_Evaluated.ipynb) in Jupyter or [Google Colab](https://colab.research.google.com/). Use a CPU runtime. Place the original `IMDB Dataset.csv` beside it or use the KaggleHub fallback. Restart the kernel and run all cells in order. If using the optional personal exercise, place five self-written reviews and their intended labels in the ignored `my_reviews.csv` before execution. Keep raw IMDb outputs private when saving a rerun.
+Open the [Week 1 notebook](NeuroNLP_Week1_Evaluated.ipynb) in Jupyter or [Google Colab](https://colab.research.google.com/). Use a CPU runtime. Place the original `IMDB Dataset.csv` beside it or use the KaggleHub fallback. Restart the kernel and run all cells in order. The personal exercise reads the supplied `personal_reviews.csv`; to test five different reviews, create an ignored `my_reviews.csv` with the same columns. Keep raw IMDb outputs private when saving a rerun.
 
 The audit used a local CSV and separate fresh IPython kernels. Week 1 retraining got 8,677 correct (87.51%), one more than the archived run. The precise reason for the difference is unresolved. An independent Week 2 fit got 9,094 correct (91.71%). The archived classifier reproduced **all 9,916** Week 2 predictions. See [why fresh fits can differ](milestones/README_week2.md).
 
